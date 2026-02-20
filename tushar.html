@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>happy birthday Niyatiiiiiiiiiiiii❤️</title>
+  <!-- Google Fonts + icon lib -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f8c9d4, #d9b0e8, #f5b0cb);
+      background-size: 400% 400%;
+      animation: gradientBG 16s ease infinite;
+      color: #2d1b3c;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* floating hearts background */
+    .hearts-bg {
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+    .heart-float {
+      position: absolute;
+      color: rgba(255, 200, 220, 0.5);
+      font-size: 1.8rem;
+      animation: floatUp 12s linear infinite;
+      bottom: -10%;
+      user-select: none;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(0.8); opacity: 0.8; }
+      100% { transform: translateY(-110vh) scale(1.2); opacity: 0; }
+    }
+
+    .wrapper {
+      position: relative;
+      z-index: 10;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem 3rem; /* Reduced bottom padding */
+    }
+
+    /* MOBILE FIX - Reduce section gaps */
+    section {
+      margin-bottom: 4rem; /* Reduced from 6rem */
+      scroll-margin-top: 2rem;
+    }
+
+    /* Extra small devices */
+    @media (max-width: 600px) {
+      .wrapper {
+        padding: 0.5rem 1rem 2rem;
+      }
+      
+      section {
+        margin-bottom: 2.5rem; /* Much smaller gap on mobile */
+      }
+      
+      h2 {
+        font-size: 2rem;
+        margin-bottom: 1rem !important;
+      }
+    }
+
+    h1, h2 {
+      font-family: 'Dancing Script', cursive;
+      font-weight: 700;
+      text-align: center;
+      color: #4a1b5e;
+      text-shadow: 0 0 15px #ffb6c1, 0 0 30px #e0a1ff;
+      margin-bottom: 1.5rem;
+    }
+
+    /* landing */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 1rem; /* Reduced gap */
+    }
+    .hero .glowing-name {
+      font-size: clamp(3rem, 15vw, 6rem);
+      font-family: 'Dancing Script', cursive;
+      color: #ffecf0;
+      text-shadow: 0 0 10px #ff9acb, 0 0 20px #ff69b4, 0 0 40px #d28bff, 0 0 80px #b87bff;
+      animation: pulseGlow 3s infinite alternate;
+    }
+    @keyframes pulseGlow {
+      from { text-shadow: 0 0 15px #ffb3d9, 0 0 25px #ff80bf, 0 0 35px #c77dff; }
+      to { text-shadow: 0 0 25px #ffe3f0, 0 0 45px #ffa6d4, 0 0 70px #e5b3ff; }
+    }
+    .hero h2 {
+      font-size: clamp(2rem, 8vw, 3.5rem);
+      font-family: 'Poppins', sans-serif;
+      font-weight: 300;
+      color: #fff2f7;
+      margin-bottom: 0.5rem;
+    }
+    #typing {
+      font-size: 1.2rem; /* Slightly smaller on all devices */
+      background: rgba(255,255,240,0.2);
+      backdrop-filter: blur(4px);
+      padding: 0.8rem 1.5rem;
+      border-radius: 50px;
+      border: 1px solid rgba(255,255,255,0.5);
+      min-height: 3.5rem;
+      width: 95%;
+      max-width: 700px;
+      margin: 0.5rem auto;
+      color: #2e0f38;
+    }
+    
+    @media (max-width: 600px) {
+      #typing {
+        font-size: 1rem;
+        padding: 0.6rem 1rem;
+        min-height: 3rem;
+      }
+    }
+    
+    .surprise-btn {
+      background: linear-gradient(45deg, #ff9dc9, #d58eff);
+      border: none;
+      color: white;
+      font-size: 1.3rem; /* Smaller */
+      font-weight: 600;
+      padding: 0.8rem 2rem; /* Smaller padding */
+      border-radius: 60px;
+      cursor: pointer;
+      box-shadow: 0 0 25px #ffa0d0, 0 0 45px #b77ef0;
+      transition: transform 0.2s, box-shadow 0.3s;
+      border: 2px solid rgba(255,255,255,0.5);
+      margin-top: 1rem; /* Reduced */
+    }
+    .surprise-btn:active { transform: scale(0.96); }
+
+    /* timeline cards */
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem; /* Reduced gap */
+      margin-top: 1.5rem; /* Reduced */
+    }
+    
+    @media (max-width: 600px) {
+      .timeline-grid {
+        gap: 1rem;
+        margin-top: 1rem;
+      }
+    }
+    
+    .timeline-card {
+      background: rgba(255, 230, 250, 0.3);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 32px;
+      padding: 1.5rem 0.8rem; /* Reduced padding */
+      text-align: center;
+      border: 1px solid rgba(255,255,255,0.6);
+      box-shadow: 0 20px 40px -10px rgba(128, 0, 128, 0.4), 0 0 20px #ffc0e0 inset;
+      transform: translateY(30px);
+      opacity: 0;
+      transition: all 0.6s ease;
+    }
+    
+    @media (max-width: 600px) {
+      .timeline-card {
+        padding: 1.2rem 0.5rem;
+      }
+    }
+    
+    .timeline-card.reveal {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .timeline-card i { font-size: 2.5rem; color: #b34180; margin-bottom: 0.5rem; } /* Smaller */
+    .timeline-card h3 { font-size: 1.5rem; font-family: 'Dancing Script', cursive; } /* Smaller */
+    .timeline-card p { font-weight: 300; font-size: 0.95rem; } /* Smaller */
+
+    /* ========== FLIP CARDS WITH IMAGES ========== */
+    .reasons-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem; /* Reduced gap */
+      margin-top: 1.5rem; /* Reduced */
+    }
+    
+    /* Mobile view */
+    @media (max-width: 700px) {
+      .reasons-grid { 
+        grid-template-columns: 1fr; 
+        gap: 1rem; /* Even smaller gap on mobile */
+        padding: 0;
+        margin-top: 1rem;
+      }
+    }
+    
+    .flip-card {
+      background-color: transparent;
+      height: 250px; /* Slightly reduced */
+      perspective: 1000px;
+      width: 100%;
+    }
+    
+    /* Mobile height adjustment */
+    @media (max-width: 700px) {
+      .flip-card {
+        height: 280px; /* Reduced from 300px */
+        margin-bottom: 0;
+      }
+    }
+    
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+      box-shadow: 0 15px 30px rgba(168, 78, 161, 0.4);
+      border-radius: 30px;
+    }
+    
+    .flip-card:hover .flip-inner {
+      transform: rotateY(180deg);
+    }
+    
+    /* Mobile touch support */
+    @media (max-width: 700px) {
+      .flip-card:active .flip-inner {
+        transform: rotateY(180deg);
+      }
+    }
+    
+    .flip-front, .flip-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      border: 3px solid white;
+      box-sizing: border-box;
+      background-size: cover !important;
+      background-position: center !important;
+      background-repeat: no-repeat !important;
+    }
+    
+    .flip-front {
+      color: white;
+      font-weight: bold;
+      font-size: 2rem;
+      text-shadow: 3px 3px 10px black;
+      background-color: #ff9acb;
+    }
+    
+    @media (max-width: 700px) {
+      .flip-front {
+        background-size: cover !important; /* Changed back to cover */
+      }
+    }
+    
+    .flip-front span {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 0.4rem 1.2rem; /* Smaller padding */
+      border-radius: 50px;
+      backdrop-filter: blur(4px);
+      border: 2px solid rgba(255,255,255,0.5);
+      display: inline-block;
+      max-width: 90%;
+      word-break: break-word;
+      font-size: 1.5rem; /* Smaller */
+    }
+    
+    @media (max-width: 700px) {
+      .flip-front span {
+        font-size: 1.3rem;
+        padding: 0.3rem 0.8rem;
+      }
+    }
+    
+    .flip-back {
+      background: linear-gradient(145deg, #ffd1e6, #e5b3ff) !important;
+      color: #4a1e4a;
+      transform: rotateY(180deg);
+      font-size: 1.3rem; /* Smaller */
+      font-weight: 600;
+      padding: 1rem; /* Smaller */
+      text-align: center;
+      border: 3px solid white;
+    }
+    
+    @media (max-width: 700px) {
+      .flip-back {
+        font-size: 1.1rem;
+        padding: 0.8rem;
+      }
+    }
+    
+    /* Images */
+    .flip-card:nth-child(1) .flip-front { background: url('./bestiiiiii/tusu1.jpeg'); background-size: cover !important; background-position: center !important; }
+    .flip-card:nth-child(2) .flip-front { background: url('./bestiiiiii/tusu2.jpeg'); background-size: cover !important; background-position: center !important; }
+    .flip-card:nth-child(3) .flip-front { background: url('./bestiiiiii/tusu3.jpeg'); background-size: cover !important; background-position: center !important; }
+    .flip-card:nth-child(4) .flip-front { background: url('./bestiiiiii/tusu4.jpeg'); background-size: cover !important; background-position: center !important; }
+    .flip-card:nth-child(5) .flip-front { background: url('./bestiiiiii/tusu5.jpeg'); background-size: cover !important; background-position: center !important; }
+    .flip-card:nth-child(6) .flip-front { background: url('./bestiiiiii/tusu6.jpeg'); background-size: cover !important; background-position: center !important; }
+
+    /* 5️⃣ SECRET BESTIE LETTER */
+    .diary-container {
+      max-width: 700px;
+      margin: 0 auto;
+      background: rgba(253, 237, 245, 0.4);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 3px solid rgba(255, 255, 255, 0.8);
+      border-radius: 40px 20px 40px 20px;
+      padding: 2rem 1.5rem; /* Reduced padding */
+      box-shadow: 0 30px 50px rgba(180, 70, 150, 0.3), 0 0 0 4px #ffe4f3 inset;
+      text-align: center;
+    }
+    
+    @media (max-width: 600px) {
+      .diary-container {
+        padding: 1.5rem 1rem;
+      }
+    }
+
+    .diary-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px; /* Smaller gap */
+      font-size: 1.8rem; /* Smaller */
+      font-family: 'Dancing Script', cursive;
+      color: #681f5c;
+      margin-bottom: 1.5rem; /* Reduced */
+    }
+
+    .diary-header i {
+      background: white;
+      border-radius: 50%;
+      padding: 8px; /* Smaller */
+      box-shadow: 0 0 20px #ffb7d2;
+      font-size: 1.3rem; /* Smaller */
+    }
+
+    .letter-preview {
+      background: rgba(255, 240, 245, 0.7);
+      border-radius: 30px;
+      padding: 1.5rem; /* Reduced */
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #3a1f3a;
+      border: 2px dashed #ffb3c6;
+      margin: 1.5rem 0; /* Reduced */
+      max-height: 250px; /* Reduced */
+      overflow-y: auto;
+      text-align: left;
+      font-family: 'Dancing Script', cursive;
+      font-weight: 500;
+      box-shadow: inset 0 0 30px #ffd9ec;
+    }
+    
+    @media (max-width: 600px) {
+      .letter-preview {
+        padding: 1rem;
+        font-size: 1rem;
+        margin: 1rem 0;
+        max-height: 200px;
+      }
+    }
+
+    .letter-preview.hidden-letter {
+      display: none;
+    }
+
+    .magic-unlock-btn {
+      background: linear-gradient(145deg, #ffb2d8, #cb93e6);
+      border: 3px solid white;
+      color: #3f1d3f;
+      font-size: 1.4rem; /* Smaller */
+      font-weight: bold;
+      padding: 1rem 2rem; /* Smaller */
+      border-radius: 60px;
+      cursor: pointer;
+      box-shadow: 0 8px 0 #a1518b, 0 15px 30px #ffbede;
+      transition: 0.08s linear;
+      margin: 0 auto 0.5rem;
+      max-width: 350px; /* Smaller */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px; /* Smaller */
+    }
+    
+    @media (max-width: 600px) {
+      .magic-unlock-btn {
+        font-size: 1.2rem;
+        padding: 0.8rem 1.2rem;
+        max-width: 280px;
+      }
+    }
+
+    .magic-unlock-btn:active {
+      transform: translateY(5px);
+      box-shadow: 0 3px 0 #a1518b, 0 15px 30px #ffbede;
+    }
+
+    .sticker-row {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 15px; /* Reduced */
+      font-size: 1.8rem; /* Smaller */
+      opacity: 0.8;
+    }
+
+    /* 6️⃣ FINAL SURPRISE */
+    .friendly-final {
+      background: rgba(255, 235, 250, 0.6);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 4px solid white;
+      border-radius: 90px 30px 90px 30px;
+      padding: 2rem 1.5rem; /* Reduced */
+      box-shadow: 0 30px 50px #d9a3d2, 0 0 0 6px #ffeef8 inset;
+      text-align: center;
+    }
+    
+    @media (max-width: 600px) {
+      .friendly-final {
+        padding: 1.5rem 1rem;
+      }
+    }
+
+    .friendly-question {
+      font-size: 3rem; /* Smaller */
+      font-family: 'Dancing Script', cursive;
+      color: #572c5e;
+      text-shadow: 0 0 20px #ffbede, 0 0 40px #c68bef;
+      margin: 1.5rem 0; /* Reduced */
+      line-height: 1.2;
+    }
+    
+    @media (max-width: 600px) {
+      .friendly-question {
+        font-size: 2.2rem;
+        margin: 1rem 0;
+      }
+    }
+
+    .options-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.5rem; /* Reduced */
+      margin: 1.5rem 0 1rem; /* Reduced */
+    }
+
+    .options-row button {
+      background: #fff5fb;
+      border: 4px solid white;
+      font-size: 2rem; /* Smaller */
+      font-weight: 600;
+      padding: 1rem 2.2rem; /* Smaller */
+      border-radius: 60px;
+      color: #a03c7a;
+      box-shadow: 0 8px 0 #c774b0, 0 20px 30px #ffb3d1;
+      cursor: pointer;
+      transition: 0.1s linear;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 180px; /* Smaller */
+      justify-content: center;
+    }
+
+    .options-row button:active {
+      transform: translateY(6px);
+      box-shadow: 0 2px 0 #c774b0, 0 20px 30px #ffb3d1;
+    }
+    
+    @media (max-width: 600px) {
+      .options-row {
+        gap: 1rem;
+      }
+      .options-row button {
+        font-size: 1.5rem;
+        padding: 0.8rem 1.5rem;
+        min-width: 140px;
+        box-shadow: 0 5px 0 #c774b0, 0 15px 25px #ffb3d1;
+      }
+    }
+
+    .friendly-note {
+      font-size: 1.5rem; /* Smaller */
+      font-family: 'Dancing Script', cursive;
+      margin-top: 1.5rem; /* Reduced */
+      color: #3f2542;
+      background: rgba(255, 215, 240, 0.7);
+      padding: 0.8rem 1.5rem; /* Smaller */
+      border-radius: 50px;
+      display: inline-block;
+      border: 2px solid white;
+      box-shadow: 0 0 20px #feb0d0;
+    }
+    
+    @media (max-width: 600px) {
+      .friendly-note {
+        font-size: 1.2rem;
+        padding: 0.6rem 1rem;
+        margin-top: 1rem;
+      }
+    }
+
+    .balloon-mini {
+      width: 45px; /* Smaller */
+      height: 60px; /* Smaller */
+      border-radius: 50%; 
+      box-shadow: 0 0 0 3px white; 
+      animation: float 3s infinite;
+    }
+    
+    @media (max-width: 600px) {
+      .balloon-mini {
+        width: 35px;
+        height: 45px;
+      }
+    }
+    
+    @keyframes float { 
+      0%{transform:translateY(0);} 
+      50%{transform:translateY(-10px);}
+      100%{transform:translateY(0);} 
+    }
+
+    #bg-music { display: none; }
+    
+    .flip-front img-error-fallback {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="hearts-bg" id="heartBg"></div>
+
+  <div class="wrapper">
+    <!-- LANDING -->
+    <section id="landing" class="hero">
+      <h1 class="glowing-name">Niyatiiiii❤️</h1>
+      <h2>happy birthday</h2>
+      <div id="typing"></div>
+      <button class="surprise-btn" id="surpriseBtn">Click for Surprise 🎁</button>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="timeline">
+      <h2>our crazy friendship journey</h2>
+      <div class="timeline-grid">
+        <div class="timeline-card"><i class="fas fa-handshake"></i><h3>First Meet 🤝</h3><p>awkward hello that turned into non-stop talks</p></div>
+        <div class="timeline-card"><i class="fas fa-comment-dots"></i><h3>First Long Chat 📱</h3><p>late night calls, unlimited bakchodi & laughter</p></div>
+        <div class="timeline-card"><i class="fas fa-laugh-squint"></i><h3>Crazy Memories 😜</h3><p>stupid jokes, unforgettable moments</p></div>
+        <div class="timeline-card"><i class="fas fa-star"></i><h3>Still Together 🌟</h3><p>forever partners in crime</p></div>
+      </div>
+    </section>
+
+    <!-- 4️⃣ REASONS FLIP CARDS -->
+    <section>
+      <h2>reasons I Talk To You</h2>
+      <div class="reasons-grid">
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"><span>😊</span></div>
+            <div class="flip-back">your smile lights my world ✨</div>
+          </div>
+        </div>
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"><span>🎧</span></div>
+            <div class="flip-back">the way you listen 🎧</div>
+          </div>
+        </div>
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"><span>🎵</span></div>
+            <div class="flip-back">your laugh is my melody 🎵</div>
+          </div>
+        </div>
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"><span>🦋</span></div>
+            <div class="flip-back">you make me brave 🦋</div>
+          </div>
+        </div>
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"><span>💕</span></div>
+            <div class="flip-back">your kindness 💕</div>
+          </div>
+        </div>
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front"><span>🏠</span></div>
+            <div class="flip-back">you're my home 🏠</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECRET LETTER -->
+    <section id="letter">
+      <div class="diary-container">
+        <div class="diary-header">
+          <i class="fas fa-lock" id="lockIcon"></i> 
+          <span>Secret bestie diary</span> 
+          <i class="fas fa-feather-alt"></i>
+        </div>
+
+        <div id="secretLetter" class="letter-preview hidden-letter">
+          <i class="fas fa-quote-left" style="opacity:0.5;"></i>  
+          Dear Niyati, 💙<br><br>
+          Thank you for being my unpaid therapist, my late-night partner, and my daily dose of laughter 😂<br>
+          From stupid fights to instant patch-ups — you’ve always been my constant.<br><br>
+          No matter where life takes us, just remember… I’ll always be one call away 📞<br>
+          Forever partners in crime 🤝✨<br>
+          <i class="fas fa-quote-right" style="opacity:0.5; display:block; text-align:right;"></i>
+        </div>
+        
+        <button class="magic-unlock-btn" id="unlockBtn">
+          <i class="fas fa-magic"></i> Unlock our madness <i class="fas fa-crown"></i>
+        </button>
+
+        <div class="sticker-row">
+          <span>✨</span> <i class="fas fa-heart"></i> <i class="fas fa-star"></i> <i class="fas fa-heart"></i> <span>✨</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL SURPRISE -->
+    <section id="final">
+      <div class="friendly-final">
+        <div style="display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 1rem;">
+          <div class="balloon-mini" style="background:#ff9dc4;"></div>
+          <div class="balloon-mini" style="background:#c99eff; animation-delay:0.4s;"></div>
+          <div class="balloon-mini" style="background:#ffd483; animation-delay:0.8s;"></div>
+        </div>
+
+        <div class="friendly-question">
+          Heyy bestie, Ur Best Day in Feb 💕
+        </div>
+
+        <div class="options-row">
+          <button id="yesBtn"><i class="fas fa-heart"></i> 21st Feb</button>
+        </div>
+       
+        <div class="friendly-note">
+          (ONCE AGAIN HAPPY BIRTHDAY NIYATIIIIII 💕)
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <audio id="bg-music" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+  </audio>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1"></script>
+
+  <script>
+    (function() {
+      const music = document.getElementById('bg-music');
+      const surpriseBtn = document.getElementById('surpriseBtn');
+      const typingEl = document.getElementById('typing');
+      const timelineCards = document.querySelectorAll('.timeline-card');
+      const unlockBtn = document.getElementById('unlockBtn');
+      const letterDiv = document.getElementById('secretLetter');
+      const lockIcon = document.getElementById('lockIcon');
+      const yesBtn = document.getElementById('yesBtn');
+
+      // Floating hearts
+      function createHeart() {
+        const bg = document.getElementById('heartBg');
+        const heart = document.createElement('div');
+        heart.classList.add('heart-float');
+        heart.innerHTML = '❤️';
+        heart.style.left = Math.random() * 100 + '%';
+        heart.style.fontSize = (Math.random() * 2 + 1) + 'rem';
+        heart.style.animationDuration = (Math.random() * 8 + 6) + 's';
+        heart.style.opacity = Math.random() * 0.5 + 0.3;
+        bg.appendChild(heart);
+        setTimeout(() => { heart.remove(); }, 15000);
+      }
+      setInterval(createHeart, 600);
+
+      // Typing effect
+      const phrases = [
+        "My dearest friend, honestly, talking to you is always the highlight of my day!...",
+        "You are genuinely one of the most kind, humble, and sweetest people I know, and let’s not forget how incredibly pretty you are! 🥰 "
+      ];
+      let idx = 0, charIdx = 0, isDeleting = false;
+      function typeEffect() {
+        let current = phrases[idx];
+        if (isDeleting) {
+          typingEl.textContent = current.substring(0, charIdx--);
+          if (charIdx < 0) { isDeleting = false; idx = (idx + 1) % phrases.length; }
+        } else {
+          typingEl.textContent = current.substring(0, charIdx++);
+          if (charIdx === current.length) { isDeleting = true; setTimeout(typeEffect, 2000); return; }
+        }
+        setTimeout(typeEffect, isDeleting ? 60 : 120);
+      }
+      typeEffect();
+
+      // Surprise button
+      surpriseBtn.addEventListener('click', () => {
+        confetti({ particleCount: 150, spread: 100, origin: { y: 0.6 }, colors: ['#ff9acb', '#ffffff', '#d9b0e8'] });
+        setTimeout(() => confetti({ particleCount: 100, spread: 70, origin: { y: 0.5, x: 0.2 }, colors: ['#ffb3d9', '#bda0ff'] }), 200);
+        music.play().catch(e => console.log("audio play failed", e));
+        document.getElementById('timeline').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      // Scroll reveal
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('reveal');
+          }
+        });
+      }, { threshold: 0.2 });
+      timelineCards.forEach(c => observer.observe(c));
+
+      // Unlock letter
+      unlockBtn.addEventListener('click', () => {
+        for (let i=0; i<20; i++) {
+          setTimeout(() => {
+            confetti({ particleCount: 6, spread: 60, origin: { x: 0.2 + (i*0.03), y: 0.6 }, colors: ['#ff4d7a', '#ffb3d9', '#f0c0ff'], shapes: ['heart'] });
+          }, i*30);
+        }
+        if (lockIcon) lockIcon.className = 'fas fa-lock-open';
+        letterDiv.classList.remove('hidden-letter');
+        confetti({ particleCount: 50, spread: 40, origin: { y: 0.5 } });
+      });
+
+      // Fireworks
+      function fireworkExplosion() {
+        confetti({ particleCount: 250, spread: 130, origin: { y: 0.6 }, colors: ['#ff69b4', '#ffd700', '#b180ff'] });
+        setTimeout(() => confetti({ particleCount: 250, spread: 110, origin: { y: 0.5, x: 0.3 }, colors: ['#ffb3de', '#c2a2ff'] }), 150);
+        setTimeout(() => confetti({ particleCount: 250, spread: 110, origin: { y: 0.4, x: 0.7 }, colors: ['#ff99bb', '#ec9eff'] }), 300);
+      }
+      if (yesBtn) yesBtn.addEventListener('click', fireworkExplosion);
+
+      // Fix for mobile touch
+      if ('ontouchstart' in window) {
+        document.querySelectorAll('.flip-card').forEach(card => {
+          card.addEventListener('touchstart', function(e) {
+            e.preventDefault();
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
